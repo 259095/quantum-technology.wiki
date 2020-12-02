@@ -1,6 +1,4 @@
-Math
+[Math](https://github.com/259095/quantum-technology/wiki/Math)
 
-Sources:
-
-https://docs.microsoft.com/en-gb/quantum/
-https://github.com/Microsoft/QuantumKatas
+[Microsoft documentation](https://docs.microsoft.com/en-gb/quantum/)
+[Microsoft exercises](https://github.com/Microsoft/QuantumKatas)
